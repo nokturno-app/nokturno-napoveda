@@ -62,7 +62,7 @@ rozpozeráš v Stremiu či Nuviu, sa do 15 minút objaví v **Naposledy pozreté
 - Home Assistant sťahuje sám, hneď ako je prepojený s Traktom. [Synchronizáciou](synchronizace.md) to potom dostanú
   aj Kodi v skupine, ktoré k Traktu prihlásené nie sú.
 
-Prvýkrát sa berú pozretia za posledných 90 dní. Keď na Trakte pozretie zmažeš, v Nokturne zostane.
+Prvýkrát sa prenesie celá história pozretí. Pri dlhej histórii to trvá niekoľko kôl synchronizácie (každých 15 minút). Keď na Trakte pozretie zmažeš, v Nokturne zostane.
 Rozpozeraný titul bez známej stopáže (pri niektorých dieloch ju Trakt nevedie) sa neprenesie.
 
 Každá pripojená aplikácia sa počíta do limitu bezplatného účtu (pozri nižšie).

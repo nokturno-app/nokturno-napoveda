@@ -36,7 +36,7 @@ Hlášky:
 | „CZtor omezil počet požadavků, zkus to za chvíli.“ | počkej chvíli, Nokturno se CZtoru na čas nebude dotazovat, pak to zkus znovu |
 | „úložiště CZtor teď stream nevydalo – zkus jiný ze seznamu“ | vyber ve výpisu jiný stream |
 
-**Odhlásit toto zařízení** zruší spárování jen v tomto Kodi.
+**Odhlásit toto zařízení** zruší spárování jen v tomto Kodi. Když obnovíš zálohu Kodi z jiného zařízení, dej **Odhlásit toto zařízení** a spáruj Kodi znovu PINem – jinak by se obě zařízení hlásila stejně.
 
 Stáhnout jde jen to, co CZtor povolí. Streamy, které stažení nepovolují, Kodi ve výběru ke stažení neukáže.
 

@@ -71,6 +71,7 @@ Když je chceš, založ si je ze šablony – a můžeš si je rovnou upravit, t
 | **Tituly musí mít** | jen při dvou a víc žánrech: **všechny vybrané žánry**, nebo **aspoň jeden vybraný žánr** |
 | **Země původu (nejvýš 5)** | Česko, Slovensko, Československo, USA, Velká Británie, Francie, Německo, Itálie, Španělsko, Polsko, Maďarsko, Jižní Korea, Japonsko, Dánsko, Švédsko, Norsko |
 | **Vyloučit země (nic = žádné)** | ptá se jen tehdy, když nejsou vybrané žádné země původu (vybrané země mají přednost). Titul z vyloučené země se neukáže, titul bez údaje o zemi projde. V názvu pak stojí třeba „bez USA“. Filtr se použije až na vrácené tituly, takže stránka katalogu může mít méně titulů. |
+| **Vyloučit žánry (nic = žádné)** | titul s kterýmkoli vyloučeným žánrem se neukáže, třeba „Komedie“ bez „Animovaný“. Žánr vybraný nahoře se nabízet nebude. V názvu pak stojí třeba „bez Animovaný“. |
 | **Roky** | **Bez omezení**, **Od–do** (rok od a do, prázdné = bez omezení), nebo **Posledních X let** (1–50, výchozí 5) |
 | **Řadit podle** | **Oblíbenosti**, **Hodnocení na TMDB** (jen tituly s dost hlasy), **Data vydání** (nejnovější první), **Abecedy** (oblíbené tituly podle názvu) |
 | **Jazyk zvuku** * | Libovolné, Čeština, Slovenština, Čeština nebo slovenština, Angličtina, Maďarština |
@@ -173,7 +174,7 @@ Ve Stremiu se katalogy skládají ve formuláři nastavení doplňku.
 3. Vyplň:
    - **Druh** (Filmy nebo Seriály) a případně **Ze šablony**,
    - režim **Katalog z TMDB** nebo **Jen tituly se streamem**,
-   - **Žánry**, **Témata**, **Země původu**, **Vyloučit země** (platí, jen když nejsou vybrané země původu), **Roky** a **Řadit podle**,
+   - **Žánry**, **Témata**, **Země původu**, **Vyloučit země** (platí, jen když nejsou vybrané země původu), **Vyloučit žánry**, **Roky** a **Řadit podle**,
    - u ověřovaného režimu **Jazyk zvuku**, **Titulky**, **Minimální kvalita**, **5.1 a víc** a **Zobrazit seřazené podle**,
    - **Název** (do 40 znaků, doplní se sám).
 4. Dej **Uložit změny** a **doplněk ve Stremiu přidej znovu**. Stremio si seznam katalogů pamatuje, takže změnu
