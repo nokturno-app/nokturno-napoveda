@@ -96,6 +96,7 @@ Místní nabídka (podržet OK nebo pravé tlačítko) u filmu a dílu nabízí:
 - **Vybrat stream** – dialog výběru i u rozkoukaného titulu, který by jinak pokračoval rovnou. Vždy hledá znovu, ne z uloženého výsledku.
 - **Stáhnout** – stejný dialog, vybraný stream se stáhne místo přehrání.
 - **Podobné tituly**
+- **Kolekce** – jen u filmu a jen s vlastním klíčem TMDB: všechny filmy ze stejné série (třeba všechny díly Matrixu) od nejstaršího.
 - **Přidat do Mého seznamu** / **Odebrat z Mého seznamu**
 - **Hlídat nové díly** (seriál), **Hlídat, až bude k dispozici** (film), **Kontrolovat dál** (díl), v Hlídaných u titulu i seriálu **Požadavky na stream…** (kvalita, 5.1, dabing, titulky) – viz [Hlídané](../../cs/hlidane.md).
 - **Označit jako zhlédnuté** / **Označit jako nezhlédnuté**

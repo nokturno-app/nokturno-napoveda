@@ -82,6 +82,10 @@ predvolene zapnutá) a odobratie sa prepíše aj na ostatné zariadenia. V Home 
 Tituly z Watchlistu už nie sú v [Sledovaných](hlidane.md). Keď chceš vedieť, kedy sa niektorý dá pustiť, zapni pri ňom
 stráženie ručne.
 
+## Moje zoznamy na Trakte
+V Kodi je v **Mojom zozname** priečinok **Moje zoznamy na Trakte** (len keď si prihlásený k Traktu). Nájdeš v ňom
+zoznamy, ktoré si si na Trakte zostavil sám, a v nich filmy aj seriály. Zoznamy sa upravujú na Trakte, Nokturno ich len číta.
+
 ## Bezplatný účet: najviac dve aplikácie
 Bezplatný účet na Trakte môže mať pripojené len **dve aplikácie tretích strán naraz**. Keď už dve iné máš,
 Nokturno sa nepripojí. Niektorú odpoj na trakt.tv v nastaveniach účtu, v zozname pripojených aplikácií.

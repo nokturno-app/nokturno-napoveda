@@ -71,7 +71,8 @@ Keď ich chceš, založ si ich zo šablóny – a môžeš si ich rovno upraviť
 | **Tituly musia mať** | len pri dvoch a viac žánroch: **všetky vybrané žánre**, alebo **aspoň jeden vybraný žáner** |
 | **Krajiny pôvodu (najviac 5)** | Česko, Slovensko, Československo, USA, Veľká Británia, Francúzsko, Nemecko, Taliansko, Španielsko, Poľsko, Maďarsko, Južná Kórea, Japonsko, Dánsko, Švédsko, Nórsko |
 | **Vylúčiť krajiny (nič = žiadne)** | pýta sa len vtedy, keď nie sú vybrané žiadne krajiny pôvodu (vybrané krajiny majú prednosť). Titul z vylúčenej krajiny sa neukáže, titul bez údaja o krajine prejde. V názve potom stojí napríklad „bez USA“. Filter sa použije až na vrátené tituly, takže stránka katalógu môže mať menej titulov. |
-| **Vylúčiť žánre (nič = žiadne)** | titul s ktorýmkoľvek vylúčeným žánrom sa neukáže, napríklad „Komédia“ bez „Animovaný“. Žáner vybraný hore sa ponúkať nebude. V názve potom stojí napríklad „bez Animovaný“. |
+| **Vylúčiť žánre (nič = žiadne)** | najviac 20. Titul s ktorýmkoľvek vylúčeným žánrom sa neukáže, napríklad „Komédia“ bez „Animovaný“. Žáner vybraný hore sa ponúkať nebude. V názve potom stojí napríklad „bez Animovaný“. |
+| **Služby (nič = všetky)** | Netflix, HBO Max, Disney+, Prime Video, Apple TV+, SkyShowtime, Oneplay, Prima Plus, Canal+. Katalóg ukáže len tituly, ktoré vybraná služba ponúka v Česku (podľa TMDB). Pri viacerých službách stačí, aby titul mala aspoň jedna. |
 | **Roky** | **Bez obmedzenia**, **Od–do** (rok od a do, prázdne = bez obmedzenia), alebo **Posledných X rokov** (1–50, predvolené 5) |
 | **Radiť podľa** | **Obľúbenosti**, **Hodnotenia na TMDB** (len tituly s dosť hlasmi), **Dátumu vydania** (najnovšie prvé), **Abecedy** (obľúbené tituly podľa názvu) |
 | **Jazyk zvuku** * | Ľubovoľné, Čeština, Slovenčina, Čeština alebo slovenčina, Angličtina, Maďarčina |
@@ -174,7 +175,7 @@ V Stremiu sa katalógy skladajú vo formulári nastavení doplnku.
 3. Vyplň:
    - **Druh** (Filmy alebo Seriály) a prípadne **Zo šablóny**,
    - režim **Katalóg z TMDB** alebo **Len tituly so streamom**,
-   - **Žánre**, **Témy**, **Krajina pôvodu**, **Vylúčiť krajiny** (platí, len keď nie sú vybrané krajiny pôvodu), **Vylúčiť žánre**, **Roky** a **Zoradiť podľa**,
+   - **Žánre**, **Témy**, **Krajina pôvodu**, **Vylúčiť krajiny** (platí, len keď nie sú vybrané krajiny pôvodu), **Vylúčiť žánre**, **Služby**, **Roky** a **Zoradiť podľa**,
    - pri overovanom režime **Jazyk zvuku**, **Titulky**, **Minimálna kvalita**, **5.1 a viac** a **Zobraziť zoradené podľa**,
    - **Názov** (do 40 znakov, doplní sa sám).
 4. Daj **Uložiť zmeny** a **doplnok v Stremiu pridaj znova**. Stremio si zoznam katalógov pamätá, takže zmenu
