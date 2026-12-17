@@ -74,6 +74,7 @@ Když je chceš, založ si je ze šablony – a můžeš si je rovnou upravit, t
 | **Vyloučit žánry (nic = žádné)** | nejvýš 20. Titul s kterýmkoli vyloučeným žánrem se neukáže, třeba „Komedie“ bez „Animovaný“. Žánr vybraný nahoře se nabízet nebude. V názvu pak stojí třeba „bez Animovaný“. |
 | **Služby (nic = všechny)** | Netflix, HBO Max, Disney+, Prime Video, Apple TV+, SkyShowtime, Oneplay, Prima Plus, Canal+. Katalog ukáže jen tituly, které vybraná služba nabízí v Česku (podle TMDB). Při víc službách stačí, aby titul měla aspoň jedna. |
 | **Roky** | **Bez omezení**, **Od–do** (rok od a do, prázdné = bez omezení), nebo **Posledních X let** (1–50, výchozí 5) |
+| **Nové díly od roku** | jen u seriálů. Ukáže seriály, kterým od zadaného roku vyšel aspoň jeden díl, i když začaly dřív. Prázdné = bez omezení. |
 | **Řadit podle** | **Oblíbenosti**, **Hodnocení na TMDB** (jen tituly s dost hlasy), **Data vydání** (nejnovější první), **Abecedy** (oblíbené tituly podle názvu) |
 | **Jazyk zvuku** * | Libovolné, Čeština, Slovenština, Čeština nebo slovenština, Angličtina, Maďarština |
 | **Titulky** * | stejné možnosti jako jazyk zvuku |
@@ -175,7 +176,7 @@ Ve Stremiu se katalogy skládají ve formuláři nastavení doplňku.
 3. Vyplň:
    - **Druh** (Filmy nebo Seriály) a případně **Ze šablony**,
    - režim **Katalog z TMDB** nebo **Jen tituly se streamem**,
-   - **Žánry**, **Témata**, **Země původu**, **Vyloučit země** (platí, jen když nejsou vybrané země původu), **Vyloučit žánry**, **Služby**, **Roky** a **Řadit podle**,
+   - **Žánry**, **Témata**, **Země původu**, **Vyloučit země** (platí, jen když nejsou vybrané země původu), **Vyloučit žánry**, **Služby**, **Roky**, u seriálů **Nové díly od roku** a **Řadit podle**,
    - u ověřovaného režimu **Jazyk zvuku**, **Titulky**, **Minimální kvalita**, **5.1 a víc** a **Zobrazit seřazené podle**,
    - **Název** (do 40 znaků, doplní se sám).
 4. Dej **Uložit změny** a **doplněk ve Stremiu přidej znovu**. Stremio si seznam katalogů pamatuje, takže změnu

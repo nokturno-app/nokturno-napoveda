@@ -74,6 +74,7 @@ Keď ich chceš, založ si ich zo šablóny – a môžeš si ich rovno upraviť
 | **Vylúčiť žánre (nič = žiadne)** | najviac 20. Titul s ktorýmkoľvek vylúčeným žánrom sa neukáže, napríklad „Komédia“ bez „Animovaný“. Žáner vybraný hore sa ponúkať nebude. V názve potom stojí napríklad „bez Animovaný“. |
 | **Služby (nič = všetky)** | Netflix, HBO Max, Disney+, Prime Video, Apple TV+, SkyShowtime, Oneplay, Prima Plus, Canal+. Katalóg ukáže len tituly, ktoré vybraná služba ponúka v Česku (podľa TMDB). Pri viacerých službách stačí, aby titul mala aspoň jedna. |
 | **Roky** | **Bez obmedzenia**, **Od–do** (rok od a do, prázdne = bez obmedzenia), alebo **Posledných X rokov** (1–50, predvolené 5) |
+| **Nové diely od roku** | len pri seriáloch. Ukáže seriály, ktorým od zadaného roka vyšiel aspoň jeden diel, aj keď začali skôr. Prázdne = bez obmedzenia. |
 | **Radiť podľa** | **Obľúbenosti**, **Hodnotenia na TMDB** (len tituly s dosť hlasmi), **Dátumu vydania** (najnovšie prvé), **Abecedy** (obľúbené tituly podľa názvu) |
 | **Jazyk zvuku** * | Ľubovoľné, Čeština, Slovenčina, Čeština alebo slovenčina, Angličtina, Maďarčina |
 | **Titulky** * | rovnaké možnosti ako jazyk zvuku |
@@ -175,7 +176,7 @@ V Stremiu sa katalógy skladajú vo formulári nastavení doplnku.
 3. Vyplň:
    - **Druh** (Filmy alebo Seriály) a prípadne **Zo šablóny**,
    - režim **Katalóg z TMDB** alebo **Len tituly so streamom**,
-   - **Žánre**, **Témy**, **Krajina pôvodu**, **Vylúčiť krajiny** (platí, len keď nie sú vybrané krajiny pôvodu), **Vylúčiť žánre**, **Služby**, **Roky** a **Zoradiť podľa**,
+   - **Žánre**, **Témy**, **Krajina pôvodu**, **Vylúčiť krajiny** (platí, len keď nie sú vybrané krajiny pôvodu), **Vylúčiť žánre**, **Služby**, **Roky**, pri seriáloch **Nové diely od roku** a **Zoradiť podľa**,
    - pri overovanom režime **Jazyk zvuku**, **Titulky**, **Minimálna kvalita**, **5.1 a viac** a **Zobraziť zoradené podľa**,
    - **Názov** (do 40 znakov, doplní sa sám).
 4. Daj **Uložiť zmeny** a **doplnok v Stremiu pridaj znova**. Stremio si zoznam katalógov pamätá, takže zmenu
